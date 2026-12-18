@@ -1,0 +1,22 @@
+{
+  "source": "Public RPC read",
+  "id": 5042002,
+  "name": "Arc Testnet",
+  "asset": "USDC",
+  "url": "https://rpc.testnet.arc.io",
+  "token": "0x3600000000000000000000000000000000000000",
+  "owner": "0x3600000000000000000000000000000000000000",
+  "spender": "0x3600000000000000000000000000000000000000",
+  "limits": {
+    "gas": "0.001",
+    "reserve": "100",
+    "cap": "50"
+  },
+  "block": "77939141",
+  "hash": "0x6a900c268d331e378a65981220ce69cccc0f72df8986dd051cbe36a03d422e13",
+  "blockUTC": "2026-12-18T07:04:29.000Z",
+  "nativeAmount": "189.028",
+  "tokenAmount": "189.028",
+  "allowance": "0",
+  "alerts": []
+}
